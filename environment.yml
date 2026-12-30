@@ -1,0 +1,14 @@
+name: skillbox_final
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - selenium
+  - requests
+  - requests-mock
+  - pytest
+  - pytest-rerunfailures
+  - webdriver-manager
+  - allure-pytest
+  - flake8
+
